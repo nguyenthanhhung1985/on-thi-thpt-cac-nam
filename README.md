@@ -18,3 +18,16 @@ Kho lưu trữ trọn bộ **11 Agent Skills** phục vụ ôn thi tốt nghiệ
 - [Ôn thi tốt nghiệp THPT môn Giáo dục Kinh tế và Pháp luật](./on-thi-tot-nghiep-thpt-gdkt-pl/SKILL.md) — Ôn 9 chủ đề Kinh tế & Pháp luật 12, kiến thức 10–11 và kỹ năng phân tích tình huống Đúng/Sai.
 - [Ôn thi tốt nghiệp THPT môn Tin học](./on-thi-tot-nghiep-thpt-tin-hoc/SKILL.md) — Ôn AI, Mạng, HTML/CSS, SQL, Python và 2 định hướng riêng CS và ICT.
 - [Ôn thi tốt nghiệp THPT môn Công nghệ](./on-thi-tot-nghiep-thpt-cong-nghe/SKILL.md) — Ôn thi tách 2 định hướng Công nghệ Công nghiệp (Điện – Điện tử) và Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản).
+
+- ---
+
+## Cách sử dụng nhanh
+
+### 1. Dùng trên điện thoại (Gemini, ChatGPT, Claude)
+1. Mở thư mục môn học bạn cần (hoặc `tim-lo-hong-kien-thuc` nếu muốn kiểm tra chỗ hổng trước).
+2. Copy nội dung file `SKILL.md` dán vào phần **Hướng dẫn (Instructions)** của Gemini Gem / ChatGPT Project / Claude Project (hoặc dán trực tiếp vào đầu cuộc trò chuyện).
+3. Đính kèm hoặc dán thêm các file trong thư mục `references/` của môn đó để AI tra cứu cấu trúc đề, công thức và bẫy lỗi chuẩn Chương trình GDPT 2018.
+
+### 2. Dùng với AI Agent trên máy tính (Claude Code, Cursor, Codex, VS Code)
+```bash
+git clone https://github.com/nguyenthanhhung1985/on-thi-thpt-cac-nam.git
