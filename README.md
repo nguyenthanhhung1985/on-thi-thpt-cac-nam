@@ -11,3 +11,4 @@ Kho lưu trữ các bộ Agent Skills phục vụ ôn thi tốt nghiệp THPT th
 - [Ôn thi tốt nghiệp THPT môn Địa lí](./on-thi-tot-nghiep-thpt-dia-li/SKILL.md) — Ôn Địa lí Việt Nam không dùng Atlat, phân tích biểu đồ bảng số liệu và công thức tính Phần III.
 - [Ôn thi tốt nghiệp THPT môn Tiếng Anh](./on-thi-tot-nghiep-thpt-tieng-anh/SKILL.md) — Chiến lược 50 phút cho 40 câu theo dạng mới (Thông báo, Tờ rơi, Sắp xếp, Điền mệnh đề, Đọc hiểu 8–10 câu).
 - [Ôn thi tốt nghiệp THPT môn Sinh học](./on-thi-tot-nghiep-thpt-sinh-hoc/SKILL.md) — Ôn Di truyền, Tiến hóa, Sinh thái 12, Sinh lí 11 và công thức tính Phần III.
+- [Ôn thi tốt nghiệp THPT môn Tin học](./on-thi-tot-nghiep-thpt-tin-hoc/SKILL.md) — Ôn AI, Mạng, HTML/CSS, SQL, Python và 2 định hướng riêng CS và ICT.
