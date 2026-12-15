@@ -7,3 +7,4 @@ Kho lưu trữ các bộ Agent Skills phục vụ ôn thi tốt nghiệp THPT th
 - [Ôn thi tốt nghiệp THPT môn Ngữ văn](./on-thi-tot-nghiep-thpt-ngu-van/SKILL.md) — Kỹ năng Đọc hiểu ngữ liệu ngoài sách giáo khoa và phương pháp viết đoạn văn 200 chữ, bài văn 600 chữ.
 - [Ôn thi tốt nghiệp THPT môn Lịch sử](./on-thi-tot-nghiep-thpt-lich-su/SKILL.md) — Ôn tập 6 chủ đề Lịch sử 12, 2 chủ đề Lịch sử 11 và kỹ thuật xử lý câu hỏi Đúng/Sai tư liệu.
 - [Ôn thi tốt nghiệp THPT môn Vật lí](./on-thi-tot-nghiep-thpt-vat-li/SKILL.md) — Ôn 4 chương Vật lí 12 (Nhiệt, Khí, Từ trường, Hạt nhân), kiến thức lớp 11 và kỹ năng đồ thị thí nghiệm.
+- [Ôn thi tốt nghiệp THPT môn Hóa học](./on-thi-tot-nghiep-thpt-hoa-hoc/SKILL.md) — Ôn 8 chương Hóa 12, phổ IR/MS, thí nghiệm thực tế và chiến lược làm 3 dạng câu hỏi.
